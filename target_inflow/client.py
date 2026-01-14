@@ -9,7 +9,8 @@ class InflowSink(HotglueSink):
         """Return the http headers needed."""
         api_key = self.config.get('api_key')
         headers = {
-            "Authorization": f"Bearer {api_key}"
+            "Authorization": f"Bearer {api_key}",
+            "Accept": "application/json;version=2025-06-24",
         }
         return headers
 
